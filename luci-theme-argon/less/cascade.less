@@ -262,6 +262,14 @@ select[multiple="multiple"] {
   position: static;
 }
 
+/* dockerman's #docker_apply_overlay centers its own .alert-message with
+   width:60% + margin:auto. Argon's base .alert-message sets left:50%,
+   which shoves that box to the right edge. Reset it so it centers. */
+#docker_apply_overlay .alert-message {
+  left: auto;
+  transform: none;
+}
+
 .alert-message>h4 {
   font-size: 110%;
   font-weight: bold;
